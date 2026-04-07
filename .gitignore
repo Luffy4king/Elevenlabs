@@ -44,3 +44,8 @@ next-env.d.ts
 /.clerk/
 
 /src/generated/prisma
+/scripts/system-voices
+
+__pycache__
+
+chatterbox_tts.py
